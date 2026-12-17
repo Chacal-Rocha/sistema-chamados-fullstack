@@ -1,11 +1,83 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sistema de Chamados de TI</title>
 </head>
 <body>
-    
+    <header>
+        <h1>SisComp</h1>
+        <nav>
+            <ul>
+                <li class="crumb">
+                    <a href="#novo-chamado">Abertura de chamados</a>
+                </li>
+                <li class="crumb">
+                    <a href="#lista-chamados">Fila de chamados</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="novo-chamado">
+            <h2>Abrir um novo chamado</h2>
+            <form method="get">
+                <label for="ticket-requester">Solicitante: </label>
+                <input type="text" name="ticket-requester" id="ticket-requester" placeholder="Digite o seu nome" required>
+                <label for="ticket-category">Categoria: </label>
+                <select name="ticket-category" id="ticket-category" required>
+                    <option value="">Selecione uma categoria</option>
+                    <option value="Hardware">Hardware</option>
+                    <option value="Rede">Rede</option>
+                    <option value="Software/Sistemas">Software/Sistemas</option>
+                </select>
+                <label for="ticket-priority">Prioridade: </label>
+                <select name="ticket-priority" id="ticket-priority" required>
+                    <option value="">Selecione uma prioridade</option>
+                    <option value="Baixa">Baixa</option>
+                    <option value="Média">Média</option>
+                    <option value="Alta">Alta</option>
+                </select>
+                <label for="ticket-description">Descrição: </label>
+                <textarea name="ticket-description" id="ticket-description" rows="5" placeholder="Descreva brevemente o problema" required></textarea>
+                <button type="submit">Registrar Chamado</button>
+                <button type="reset">Limpar</button>
+            </form>
+        </section>
+        <section id="lista-chamados">
+            <h2>Chamados em Andamento</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">ID</th>
+                        <th scope="col">Solicitante</th>
+                        <th scope="col">Categoria</th>
+                        <th scope="col">Prioridade</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">001</th>
+                        <td>Huann</td>
+                        <td>Hardware</td>
+                        <td>Alta</td>
+                        <td>Aberto</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">002</th>
+                        <td>Rocha</td>
+                        <td>Software</td>
+                        <td>Média</td>
+                        <td>Aberto</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <p>Criado por Chacal - Projeto Piloto</p>
+    </footer>
 </body>
 </html>
