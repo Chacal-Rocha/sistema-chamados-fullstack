@@ -4,16 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sistema de Chamados de TI</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
         <h1>SisComp</h1>
         <nav>
             <ul>
-                <li class="crumb">
+                <li>
                     <a href="#novo-chamado">Abertura de chamados</a>
                 </li>
-                <li class="crumb">
+                <li>
                     <a href="#lista-chamados">Fila de chamados</a>
                 </li>
             </ul>
@@ -27,14 +28,14 @@
                 <input type="text" name="ticket-requester" id="ticket-requester" placeholder="Digite o seu nome" required>
                 <label for="ticket-category">Categoria: </label>
                 <select name="ticket-category" id="ticket-category" required>
-                    <option value="">Selecione uma categoria</option>
+                    <option value="">--- Selecione uma categoria ---</option>
                     <option value="Hardware">Hardware</option>
                     <option value="Rede">Rede</option>
                     <option value="Software/Sistemas">Software/Sistemas</option>
                 </select>
                 <label for="ticket-priority">Prioridade: </label>
                 <select name="ticket-priority" id="ticket-priority" required>
-                    <option value="">Selecione uma prioridade</option>
+                    <option value="">--- Selecione uma prioridade ---</option>
                     <option value="Baixa">Baixa</option>
                     <option value="Média">Média</option>
                     <option value="Alta">Alta</option>
