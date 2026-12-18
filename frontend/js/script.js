@@ -11,12 +11,12 @@ form.addEventListener('submit', function(event) {
     const description = document.getElementById('ticket-description').value.trim();
     const newLine = document.createElement('tr');
     const currentID = document.getElementById('current-id');
-    const currentIdFormat = Int(currentID)
+    const currentIdFormat = Number(currentID);
     while(currentIdFormat > nextID){
         nextID++
     }
     newLine.innerHTML = `
-        <th id="${nextID}" scope="row">${nextID}</th>
+        <th id="${idFormat}" scope="row">${idFormat}</th>
         <td>${name}</td>
         <td>${category}</td>
         <td>${priority}</td>
