@@ -10,8 +10,11 @@ form.addEventListener('submit', function(event) {
     const priority = document.getElementById('ticket-priority').value.trim();
     const description = document.getElementById('ticket-description').value.trim();
     const newLine = document.createElement('tr');
+    const currentID = 
+    while(
     newLine.innerHTML = `
     <th scope="row">003</th>
+    <td>${nextID}</td>
     <td>${name}</td>
     <td>${category}</td>
     <td>${priority}</td>
